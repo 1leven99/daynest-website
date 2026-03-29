@@ -117,11 +117,11 @@ a {
 }
 
 /* ===== Language Switching ===== */
-.lang-en { display: none; }
-.lang-ko { display: inline; }
+.lang-ko { display: none; }
+.lang-en { display: inline; }
 
-body[data-lang="en"] .lang-ko { display: none; }
-body[data-lang="en"] .lang-en { display: inline; }
+body[data-lang="ko"] .lang-en { display: none; }
+body[data-lang="ko"] .lang-ko { display: inline; }
 
 /* ===== Hero Section ===== */
 .hero {

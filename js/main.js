@@ -4,7 +4,7 @@ const htmlEl = document.documentElement;
 
 function getLang() {
   const params = new URLSearchParams(window.location.search);
-  return params.get('lang') === 'en' ? 'en' : 'ko';
+  return params.get('lang') === 'ko' ? 'ko' : 'en';
 }
 
 function setLang(lang) {
@@ -24,8 +24,8 @@ function setLang(lang) {
 
   // Update URL without reload
   const url = new URL(window.location);
-  if (lang === 'en') {
-    url.searchParams.set('lang', 'en');
+  if (lang === 'ko') {
+    url.searchParams.set('lang', 'ko');
   } else {
     url.searchParams.delete('lang');
   }
